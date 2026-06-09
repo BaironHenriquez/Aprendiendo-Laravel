@@ -5,7 +5,7 @@
 ## Sintaxis
 
 1. PHP al igual que en html requiere etiquetas de inicio y fin
-'''php
+```php
 <?php
 ?>
-'''
+```
